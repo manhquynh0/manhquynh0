@@ -122,17 +122,29 @@ authentication, shopping cart, orders and admin dashboard.
 <br>
 <h2 align="center">🔥 GitHub Stats 🔥</h2>
 
-<div align="center">
-  <img
-height="170"
-src="https://github-readme-stats-sigma-five.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true"
-/>
+<h2 align="center">🔥 GitHub Stats 🔥</h2>
+
+<table align="center">
+<tr>
+<td width="50%" align="center">
 
 <img
-height="170"
-src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true"
+  src="https://github-readme-stats.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true"
+  alt="GitHub Stats"
 />
-</div>
+
+</td>
+
+<td width="50%" align="center">
+
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true"
+  alt="Top Languages"
+/>
+
+</td>
+</tr>
+</table>
 <h2 align="center">👽 Where to find me 👽</h2>
 <br>
 <!-- https://icons8.com -->
