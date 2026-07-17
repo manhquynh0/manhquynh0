@@ -2,7 +2,19 @@
 <a href="#" target="_blank">
   <img src="svg/manhquynhdev.svg" width="1200" alt="manhquynhdev" />
 </a>
+<br>
+<h2 align="center">👋 About Me</h2>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/IT_Student-0A66C2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js"/>
+</p>
+
+<p align="center">
+Passionate about building modern web applications and continuously learning new technologies.
+</p>
+<br>
 <h2 align="center">🛠 Technologies and Tools 🛠</h2>
 
 <div align="center">
@@ -45,7 +57,7 @@
 
 <p align="center">
 <a href="https://github.com/manhquynh0/trello">
-<img src="assets/trello-preview.png" width="100%" alt="Trello Clone"/>
+<img src="image/trello-preview.png" width="100%" alt="Trello Clone"/>
 </a>
 </p>
 
@@ -78,7 +90,7 @@ Drag & Drop, Material UI and responsive layout.
 
 <p align="center">
 <a href="https://light-decor.onrender.com/">
-<img src="assets/light-decor-preview.png" width="100%" alt="Light Decor"/>
+<img src="image/light-decor-preview.png" width="100%" alt="Light Decor"/>
 </a>
 </p>
 
@@ -111,28 +123,18 @@ authentication, shopping cart, orders and admin dashboard.
 <h2 align="center">🔥 GitHub Stats 🔥</h2>
 
 <div align="center">
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true&cache_seconds=1800"
+    alt="GitHub Stats"
+  />
 
-<img
-  height="170"
-  src="https://github-readme-stats.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true"
-/>
-
-<img
-  height="170"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true&langs_count=8"
-/>
-
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true&cache_seconds=1800"
+    alt="Top Languages"
+  />
 </div>
-<img
-height="170"
-src="https://github-readme-stats-sigma-five.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true"
-/>
-
-<img
-height="170"
-src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true"
-/>
-
 <h2 align="center">👽 Where to find me 👽</h2>
 <br>
 <!-- https://icons8.com -->
@@ -150,5 +152,15 @@ src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=m
   <a href="mailto:vumanhquynh2852005@gmail.com" target="top">
     <img src="https://img.icons8.com/bubbles/100/000000/apple-mail.png" alt="manhquynhdev-email" />
   </a>
+  <br>
+  <h2 align="center">📑 My Favorite Quote</h2>
+
+<p align="center">
+  <i>"Knowledge is the foundation, but action is what creates results."</i>
+  <br><br>
+  <sub><b>“Kiến thức là nền tảng, nhưng hành động mới tạo ra kết quả.”</b></sub>
+  <br>
+  <sub>— Inspired by Shark Hưng</sub>
+</p>
 </div>
 
