@@ -3,18 +3,7 @@
   <img src="svg/manhquynhdev.svg" width="1200" alt="manhquynhdev" />
 </a>
 <br>
-<h2 align="center">👋 About Me</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IT_Student-0A66C2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js"/>
-</p>
-
-<p align="center">
-Passionate about building modern web applications and continuously learning new technologies.
-</p>
-<br>
 <h2 align="center">🛠 Technologies and Tools 🛠</h2>
 
 <div align="center">
@@ -120,8 +109,7 @@ authentication, shopping cart, orders and admin dashboard.
 </tr>
 </table>
 <br>
-<h2 align="center">🔥 GitHub Stats 🔥</h2>
-
+</table>
 <h2 align="center">🔥 GitHub Stats 🔥</h2>
 
 <table align="center">
@@ -129,22 +117,25 @@ authentication, shopping cart, orders and admin dashboard.
 <td width="50%" align="center">
 
 <img
-  src="https://github-readme-stats.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true"
-  alt="GitHub Stats"
-/>
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true&cache_seconds=1800"
+    alt="GitHub Stats"
+  />
 
 </td>
 
 <td width="50%" align="center">
 
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true"
-  alt="Top Languages"
-/>
+ <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true&cache_seconds=1800"
+    alt="Top Languages"
+  />
 
 </td>
 </tr>
 </table>
+
 <h2 align="center">👽 Where to find me 👽</h2>
 <br>
 <!-- https://icons8.com -->
