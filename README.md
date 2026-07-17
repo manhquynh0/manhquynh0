@@ -124,16 +124,14 @@ authentication, shopping cart, orders and admin dashboard.
 
 <div align="center">
   <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true&cache_seconds=1800"
-    alt="GitHub Stats"
-  />
+height="170"
+src="https://github-readme-stats-sigma-five.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true"
+/>
 
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true&cache_seconds=1800"
-    alt="Top Languages"
-  />
+<img
+height="170"
+src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true"
+/>
 </div>
 <h2 align="center">👽 Where to find me 👽</h2>
 <br>
