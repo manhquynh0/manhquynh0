@@ -1,0 +1,86 @@
+<svg width="1200" height="260" viewBox="0 0 1200 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260">
+        <stop offset="0%" stop-color="#0D1117"/>
+        <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+
+    <linearGradient id="line" x1="0" y1="0" x2="1200" y2="0">
+        <stop offset="0%" stop-color="#61DAFB"/>
+        <stop offset="100%" stop-color="#58A6FF"/>
+    </linearGradient>
+
+    <filter id="shadow">
+        <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#61DAFB" flood-opacity="0.25"/>
+    </filter>
+</defs>
+
+<!-- Background -->
+<rect width="1200" height="260" rx="22" fill="url(#bg)"/>
+
+<!-- Top Line -->
+<rect x="60" y="45" width="1080" height="3" rx="2" fill="url(#line)"/>
+
+<!-- Bottom Line -->
+<rect x="60" y="215" width="1080" height="3" rx="2" fill="url(#line)"/>
+
+<!-- Title -->
+<text
+x="600"
+y="82"
+text-anchor="middle"
+font-family="Segoe UI, sans-serif"
+font-size="26"
+font-weight="700"
+fill="#61DAFB">
+
+📑 MY FAVORITE QUOTE
+
+</text>
+
+<!-- English -->
+<text
+x="600"
+y="130"
+text-anchor="middle"
+font-family="Segoe UI, sans-serif"
+font-size="24"
+font-style="italic"
+font-weight="600"
+fill="#F0F6FC"
+filter="url(#shadow)">
+
+"Knowledge is the foundation, but action is what creates results."
+
+</text>
+
+<!-- Vietnamese -->
+<text
+x="600"
+y="170"
+text-anchor="middle"
+font-family="Segoe UI, sans-serif"
+font-size="20"
+font-weight="500"
+fill="#8B949E">
+
+"Kiến thức là nền tảng, nhưng hành động mới tạo ra kết quả."
+
+</text>
+
+<!-- Footer -->
+<text
+x="600"
+y="205"
+text-anchor="middle"
+font-family="Segoe UI, sans-serif"
+font-size="18"
+font-style="italic"
+fill="#61DAFB">
+
+— Inspired by Shark Hưng —
+
+</text>
+
+</svg>

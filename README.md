@@ -118,19 +118,17 @@ authentication, shopping cart, orders and admin dashboard.
 
 <img
     height="170"
-    src="https://github-readme-stats.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true&cache_seconds=1800"
+    src="https://github-readme-stats-sigma-five.vercel.app/api?username=manhquynh0&show_icons=true&theme=react&hide_border=true"
     alt="GitHub Stats"
   />
 
 </td>
 
 <td width="50%" align="center">
-
- <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true&cache_seconds=1800"
-    alt="Top Languages"
-  />
+<img
+height="170"
+src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=manhquynh0&layout=compact&theme=react&hide_border=true"
+/>
 
 </td>
 </tr>
@@ -157,11 +155,7 @@ authentication, shopping cart, orders and admin dashboard.
   <h2 align="center">📑 My Favorite Quote</h2>
 
 <p align="center">
-  <i>"Knowledge is the foundation, but action is what creates results."</i>
-  <br><br>
-  <sub><b>“Kiến thức là nền tảng, nhưng hành động mới tạo ra kết quả.”</b></sub>
-  <br>
-  <sub>— Inspired by Shark Hưng</sub>
+  <img src="svg/quote.svg" width="100%" alt="My Favorite Quote"/>
 </p>
 </div>
 
